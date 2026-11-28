@@ -71,6 +71,7 @@ borg create                                                \
     ~/Документы/.Private                                   \
     ~/.config/mozilla                                      \
     ~/.config/gsconnect                                    \
+    ~/.config/gnome-mosaic                                 \
     ~/.local/share/claude                                  \
     ~/.local/share/gnome-shell-extensions-settings         \
     ~/.var/app

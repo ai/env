@@ -65,7 +65,8 @@ sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/t
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 sudo dnf copr enable dusansimic/themes
 sudo dnf copr enable hyperreal/better_fonts
-sudo dnf install micro zenity borgbackup openssl ffmpegthumbnailer nss-tools flac gstreamer1-plugin-libav gstreamer1-plugins-bad-freeworld gstreamer1-plugins-ugly mesa-va-drivers-freeworld mpv libva-utils vulkan-tools webp-pixbuf-loader heif-pixbuf-loader avif-pixbuf-loader libheif-tools 7zip speech-dispatcher speech-dispatcher-utils nodejs26-bin podman git tig ripgrep bat make difftastic nextcloud-client zsh util-linux-user starship eza atuin sqlite nethogs fuse-sshfs playerctl cabextract tesseract tesseract-devel podman-compose gdisk tesseract-langpack-rus zbar android-tools solaar wl-clipboard xclip fuse-encfs libgda libgda-sqlite zed  morewaita-icon-theme google-chrome-stable cabextract xorg-x11-font-utils fontconfig ydotool mosquitto
+sudo dnf copr enable mlkonrad/laccy
+sudo dnf install micro zenity borgbackup openssl ffmpegthumbnailer nss-tools flac gstreamer1-plugin-libav gstreamer1-plugins-bad-freeworld gstreamer1-plugins-ugly mesa-va-drivers-freeworld mpv libva-utils vulkan-tools webp-pixbuf-loader heif-pixbuf-loader avif-pixbuf-loader libheif-tools 7zip speech-dispatcher speech-dispatcher-utils nodejs26-bin podman git tig ripgrep bat make difftastic nextcloud-client zsh util-linux-user starship eza atuin sqlite nethogs fuse-sshfs playerctl cabextract tesseract tesseract-devel podman-compose gdisk tesseract-langpack-rus zbar android-tools solaar wl-clipboard xclip fuse-encfs libgda libgda-sqlite zed  morewaita-icon-theme google-chrome-stable cabextract xorg-x11-font-utils fontconfig ydotool mosquitto laccy
 sudo rpm -ivh --nosignature --nodigest --nofiledigest https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
 ```
 
@@ -79,7 +80,7 @@ sudo flatpak update
 Install applications from Flatpak:
 
 ```sh
-flatpak install flathub de.haeckerfelix.Fragments org.telegram.desktop org.nickvision.tubeconverter org.gnome.Loupe com.mattjakeman.ExtensionManager io.gitlab.adhami3310.Converter net.nokyan.Resources org.gnome.Calculator org.gnome.Logs org.gnome.Weather org.gnome.clocks org.gnome.Calendar org.gnome.Epiphany org.inkscape.Inkscape org.gnome.gitlab.YaLTeR.VideoTrimmer org.gnome.World.Iotas app.devsuite.Ptyxis hu.irl.cameractrls org.gnome.Snapshot org.gnome.Papers org.gimp.GIMP be.alexandervanhee.gradia com.github.PintaProject.Pinta com.yubico.yubioath org.gnome.font-viewer
+flatpak install flathub de.haeckerfelix.Fragments org.telegram.desktop org.nickvision.tubeconverter org.gnome.Loupe com.mattjakeman.ExtensionManager io.gitlab.adhami3310.Converter net.nokyan.Resources org.gnome.Calculator org.gnome.Logs org.gnome.Weather org.gnome.clocks org.gnome.Calendar org.gnome.Epiphany org.inkscape.Inkscape org.gnome.gitlab.YaLTeR.VideoTrimmer org.gnome.World.Iotas app.devsuite.Ptyxis hu.irl.cameractrls org.gnome.Snapshot org.gnome.Papers org.gimp.GIMP be.alexandervanhee.gradia com.github.PintaProject.Pinta com.yubico.yubioath org.gnome.font-viewer io.github.hernantz.timezones
 ```
 
 Remove default GNOME console.
@@ -268,13 +269,6 @@ Download the latest [`framework_tool`](https://github.com/FrameworkComputer/fram
 ```sh
 sudo cp ~/Загрузки/framework_tool /usr/local/bin
 sudo chmod a+x /usr/local/bin/framework_tool
-```
-
-Install tool for clipboard manager:
-
-```bash
-mkdir -p ~/.local/share/copyous@boerdereinar.dev/
-curl https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/es/highlight.min.js > ~/.local/share/copyous@boerdereinar.dev/highlight.min.js
 ```
 
 Install extensions from [`GNOME.md`](./GNOME.md).
