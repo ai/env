@@ -31,6 +31,7 @@
     "dock": "left"
   },
   "git_panel": {
+    "tree_view": true,
     "dock": "left"
   },
   "project_panel": {
@@ -48,7 +49,7 @@
     "claude-acp": {
       "default_config_options": {
         "model": "opus",
-        "mode": "acceptEdits"
+        "mode": "plan"
       },
       "type": "registry"
     }
