@@ -7,7 +7,8 @@ LABEL org.opencontainers.image.licenses=MIT
 RUN dnf install -yq zsh micro git gh tig make gawk psmisc procps-ng curl \
   bind-utils iputils iproute libatomic nss dbus-libs atk at-spi2-atk cups-libs \
   libdrm libXcomposite libxkbcommon libXdamage libXrandr mesa-libgbm pango \
-  alsa-lib jq which file lsof strace nmap-ncat \
+  alsa-lib jq which file lsof strace nmap-ncat libavif-tools ImageMagick \
+  ffmpeg-free \
   && dnf clean all \
   && rm -rf /var/cache/dnf
 
