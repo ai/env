@@ -4,9 +4,16 @@
   },
   "model": "opus",
   "modelSettings": {
-    "claude-opus-5-5": {}
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-mythos-5-1": {
+      "effortLevel": "low"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "xhigh"
+    }
   },
-  "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
   "preferredNotifChannel": "terminal_bell"
 }

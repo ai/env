@@ -230,3 +230,4 @@ text/x-opml+xml=zed.desktop
 application/atom+xml=zed.desktop
 application/rss+xml=zed.desktop
 text/plain=dev.zed.Zed.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
