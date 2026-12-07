@@ -1,0 +1,9 @@
+[Desktop Entry]
+    Version=1.0
+    Type=Application
+    Name=Home Assistant
+    Icon=/home/ai/.local/share/gnome-shell/extensions/hasp@greg.rum-and-code/icons/ha-logo.svg
+    Exec=true
+    NoDisplay=true
+    Categories=Utility;
+    
