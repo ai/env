@@ -13,7 +13,7 @@ RUN dnf install -yq zsh micro git gh tig make gawk psmisc procps-ng curl \
   && rm -rf /var/cache/dnf
 
 ENV NODE_VERSION=26.14.0 \
-  PNPM_VERSION=12.27.0 \
+  PNPM_VERSION=12.28.0 \
   NODE_24=24.22.3 \
   NODE_22=22.23.5 \
   DIFFT_VERSION=0.72.0 \
