@@ -3,6 +3,17 @@
     "defaultMode": "auto"
   },
   "model": "opus",
+  "enabledPlugins": {
+    "mex@mex": true
+  },
+  "extraKnownMarketplaces": {
+    "mex": {
+      "source": {
+        "source": "github",
+        "repo": "evilmartians/martian-explainer"
+      }
+    }
+  },
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
