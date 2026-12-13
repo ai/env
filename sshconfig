@@ -4,12 +4,12 @@ Host *
 Host github.com
     HostName github.com
     User git
-    IdentityFile ~/.ssh/id_ed25519
+    IdentityFile ~/.ssh/id_rsa
 
 Host susedko.local
     HostName susedko.local
     User ai
-    IdentityFile ~/.ssh/id_ed25519
+    IdentityFile ~/.ssh/id_rsa
 
 Host 127.0.0.1
     StrictHostKeyChecking no
@@ -17,6 +17,7 @@ Host 127.0.0.1
 
 Host *
   AddKeysToAgent yes
+  IdentityFile ~/.ssh/id_rsa
   IdentityFile ~/.ssh/id_ed25519
   IdentityFile ~/.ssh/id_ed25519_ru
 

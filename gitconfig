@@ -1,7 +1,7 @@
 [user]
   name  = Andrey Sitnik
   email = andrey@sitnik.es
-  signingKey = key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHfKri8pwCoINL3A88gGpZDjt3jyfxrIoYfQ8gaY3AoQ andrey@sitnik.es
+  signingKey = key::ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDG+e5HrWCbvpEJZb+E1ztZjN+GiPgJuQPtW7z4fGukVC+cP/GN244y3At2Kue4jGscg3O+WHw9w28mFpyPBtYNLNEcAuVpD/kycb8KMjPEI1eNYf0BIGOKFiiakMUqpuJMccXJmtIoSzHoCp0hwgI9RoEOIsriN+rf1XYeD63WM36fLDYDh+9R7NOYY5KL0q6Pq8H9w5yuqC6zo2lr5YERoDrmHgHj4WOULkWlKl7SltwYYefY5xOZwYBftytXQmtSctW3XRIqM5mFbB66zAXHuX6CWMdcbremS7qWjkbWW/FoC/s+YHF0NeAtUmg4uWe7eOggan3Y86cHKWNiB251l+b4AplPFNT//xi+yHIl2DjqG8v6PKZdRjJRDd2aoL9RWBHmJJKQqT+j+ca2ONCyjVtX08hBNrcqMHStF9FduwUEO4mIxeikMmZZEEADmcenIQT+boe+TL2OdHHzS4PVz3392YCguxBoYD+1HBeefFRwNgPnsghRieXr/h4/MBh+7INxYKGJYotGcBeqrm4ZAqLfty6U3erX21JLvYK5SBdWyz16gLEd0zaBq1CEWC6rGP9RlaNowWIHe3ckY7BHrAVIaY3dgj9Yg3kaPfJexF8g5iLd0z9dcksLkVkCy4OxgnvMaeaUOAE/L0308qn6kqcJ0hYV2nebSvA8ONG14Q== andrey@sitnik.es
 [alias]
   current-branch = "!git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \\(.*\\)/\\1/'"
   a  = "!git add . && git s"
