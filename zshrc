@@ -161,6 +161,12 @@ else
   alias node='dev node'
   alias multiocular='dev --port pnpm multiocular'
 
+  # Load YubiKey PIV key to ssh-agent
+  piv() {
+    ssh-add -e /usr/lib64/libykcs11.so.2 > /dev/null 2>&1
+    ssh-add -s /usr/lib64/libykcs11.so.2
+  }
+
   export OLLAMA_HOST=127.0.0.1:11435
   export PATH="$HOME/.local/lib/ollama/bin/:$PATH"
 
